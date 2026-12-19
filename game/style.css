@@ -1,0 +1,13 @@
+* { box-sizing: border-box; }
+html, body { margin: 0; min-height: 100%; background: #101820; }
+body {
+  display: grid; place-items: center; min-height: 100vh; overflow: hidden;
+  font-family: "Avenir Next", "Segoe UI", system-ui, sans-serif; color: #fff7e8;
+}
+#stage { position: relative; width: min(100vw, calc(100vh * 16 / 9)); aspect-ratio: 16 / 9; }
+#sky { display: block; width: 100%; height: 100%; background: #87b7c9; cursor: crosshair; }
+#fallback {
+  position: absolute; inset: auto 16px 16px 16px; display: none;
+  padding: 10px 14px; border-radius: 10px; background: rgba(8, 18, 24, .82);
+}
+.no-canvas #fallback { display: block; }
